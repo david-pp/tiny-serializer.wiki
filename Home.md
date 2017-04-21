@@ -9,7 +9,7 @@ make
 make install
 ```
 
-# 使用
+# 编译
 
 示例文件`a.cpp`
 
@@ -29,3 +29,14 @@ int main()
 }
 ```
 
+- 方式1：
+
+```bash
+ g++ -std=c++11 -o a a.cpp -L/usr/local/lib -ltinyserializer -lprotobuf
+``
+
+- 方式2：
+
+```bash
+g++ -std=c++11 -o a a.cpp /usr/local/include/tinyworld/archive.pb.cc -L/usr/local/lib -lprotobuf
+```
