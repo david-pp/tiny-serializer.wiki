@@ -33,7 +33,7 @@ int main()
 
 ```bash
  g++ -std=c++11 -o a a.cpp -L/usr/local/lib -ltinyserializer -lprotobuf
-``
+```
 
 - 方式2：
 
